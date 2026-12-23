@@ -1,6 +1,6 @@
 import os
 
-# Challenger: cold labneh swoosh, temperature contrast catches the yolk.
+# Challenger: cold labneh swoosh; hot-cold contrast catches the yolk.
 TEXT = (
     "Swoosh 1/4 cup cold labneh in a bowl, slide on one hot fried "
     "egg after 2 minutes: tangy cream catches the runny yolk and "
